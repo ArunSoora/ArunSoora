@@ -25,7 +25,7 @@ About 5 years of combined experience across clinical and hospital data in India,
 
 ## Skills
 
-Excel, SQL, Power BI, Python, MES, REDCap, GMP, QA, HL7/FHIR, clinical data management, data integrity
+Excel, SQL, Power BI, Python, R, MES, REDCap, GMP, QA, HL7/FHIR, clinical data management, data integrity
 
 ## Connect
 
