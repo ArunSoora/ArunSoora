@@ -11,6 +11,13 @@ About 5 years of combined experience across clinical and hospital data in India,
 - **Indiana University** — Graduate Research Assistant (Sep 2023–May 2025): Excel to SQL to Power BI reporting workflows; SQL analysis of 100,000+ records; Excel validation and reconciliation templates.
 - **Care Hospitals, Banjara Hills, Hyderabad, India** — Clinical Research Coordinator, Cardiology Study Intern (Jul 2020–Jun 2022): Supported a heart failure cardiology study of 100+ patients to understand treatment response and medication adherence, tracking Hb, ferritin, TSAT, and echocardiographic results in CRFs and Microsoft Excel, documenting adverse events, and resolving data queries under ICH-GCP.
 
+## Projects
+
+- **[Healthcare Data Analytics](https://github.com/ArunSoora/Healthcare-Data-Analytics-100k)** — Analyzed healthcare trends to support university research reporting; queried, cleaned, and validated 100,000+ records with SQL, Python, and Excel; delivered Tableau and Power BI visualizations.
+- **[Program Progress & Enrollment Analysis](https://github.com/ArunSoora/Clinical-Data-Analysis-IU-REDCap-154)** — Tracked CKM study enrollment, progress, and outcomes; validated REDCap data for 154+ participants using SQL and Excel; delivered Power BI dashboards.
+- **[EMR Evaluation](https://github.com/ArunSoora/EMR-HL7-Project)** — Checked EHR/EMR workflows against HL7/USCDI and data-quality needs; analyzed data in Excel and Python; delivered Power BI dashboards and reports.
+- **[Manufacturing Data Dashboard](https://github.com/ArunSoora/Manufacturing-Data-Dashboard)** — Identified top reject and downtime reasons in vial filling; built an Excel KPI dashboard from sample data; found 3,669 rejects and 1,554 downtime minutes, with stopper issue as the top reason.
+
 ## Education
 
 - MS in Health Informatics — Indiana University Indianapolis (2025)
