@@ -17,6 +17,7 @@ About 5 years of combined experience across clinical and hospital data in India,
 - **[Program Progress & Enrollment Analysis](https://github.com/ArunSoora/Clinical-Data-Analysis-IU-REDCap-154)** — Tracked CKM study enrollment, progress, and outcomes; validated REDCap data for 154+ participants using SQL and Excel; delivered Power BI dashboards.
 - **[EMR Evaluation](https://github.com/ArunSoora/EMR-HL7-Project)** — Checked EHR/EMR workflows against HL7/USCDI and data-quality needs; analyzed data in Excel and Python; delivered Power BI dashboards and reports.
 - **[Manufacturing Data Dashboard](https://github.com/ArunSoora/Manufacturing-Data-Dashboard)** — Identified top reject and downtime reasons in vial filling; built an Excel KPI dashboard from sample data; found 3,669 rejects and 1,554 downtime minutes, with stopper issue as the top reason.
+- **Insurance Cost Prediction Model** - R, tidyverse, ggplot2, SQL, Tableau (Indiana University Indianapolis): To predict individual insurance charges and support pricing and risk decisions, cleaned and explored data in R using age, BMI, smoking status, and region, and compared linear, polynomial, and tree-based regression models with cross-validation. Result: smoking and BMI were major cost drivers; findings presented through dashboards.
 
 ## Education
 
